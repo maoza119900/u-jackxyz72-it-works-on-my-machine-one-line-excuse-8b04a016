@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>It Works on My Machine: One Line Excuse</title>
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0f172a;
+    color: #f1f5f9;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  main {
+    max-width: 680px;
+    padding: 2rem;
+    text-align: center;
+  }
+  h1 {
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 2rem;
+  }
+  blockquote {
+    margin: 0;
+    font-size: 1.6rem;
+    line-height: 1.55;
+    font-style: italic;
+  }
+  blockquote .when {
+    color: #fbbf24;
+  }
+  p.note {
+    margin-top: 2rem;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.875rem;
+    color: #94a3b8;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>It Works on My Machine</h1>
+  <blockquote>
+    &ldquo;It works on my machine &mdash; the only laptop on Earth still
+    running Node 14, a hosts file I hacked in 2019, and a .env I typed
+    from memory at 2 a.m.; prod died at <span class="when">9:03</span>,
+    live, in front of the CEO.&rdquo;
+  </blockquote>
+  <p class="note">Run <code>python3 main.py</code> to hear the machine say it
+  itself. One line, every time &mdash; deterministic, no randomness, no
+  network, no input. Prod, tests and the demo may disagree; the laptop
+  does not.</p>
+</main>
+</body>
+</html>
